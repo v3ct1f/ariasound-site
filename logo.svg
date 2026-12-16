@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 126" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="ARIA">
+  <defs>
+    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="14" x2="0" y2="112">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".55" stop-color="#e4e5ea"/>
+      <stop offset="1" stop-color="#9c9ea8"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#flow)">
+    <!-- A, with a record dot where the crossbar would be -->
+    <path d="M16 108 52 31q6-13 19-13 14 0 14 16v74"/>
+    <path d="M60 82h.1" stroke-width="15"/>
+    <!-- R, one stroke -->
+    <path d="M114 108V34q0-16 16-16h28q22 0 22 22t-22 22h-20l40 46"/>
+    <!-- I as a mixer fader: track, gap, knob -->
+    <path d="M220 18v30M220 92v16"/>
+    <path d="M220 66v8" stroke-width="22"/>
+    <!-- A, with a level meter inside -->
+    <path d="M254 108V34q0-16 14-16 13 0 19 13l37 77"/>
+    <path d="M270 108V94M282 108V76M294 108V87" stroke-width="7"/>
+  </g>
+</svg>

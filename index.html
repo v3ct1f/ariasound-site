@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARIA · DJ, sound and light hire for private parties</title>
+<meta name="description" content="Hire a DJ and rent DJ equipment, speakers and lights for private parties and events. Delivered, installed and collected by us.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon.svg?v=2">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#top" class="logo"><img class="icon" src="icon.svg" alt="" width="34" height="31"><img src="logo.svg" alt="ARIA" width="112" height="41"></a>
+  <nav id="links" aria-label="Main"><a href="#services">Services</a><a href="#gear">Equipment</a><a href="#occasions">Occasions</a><a href="#process">Process</a></nav>
+  <a href="#contact" class="enquire">Enquire</a>
+  <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="links">Menu</button>
+</header>
+
+<main>
+<section class="hero" id="top" aria-roledescription="carousel" aria-label="What we do">
+  <div class="slides">
+    <article class="slide on" data-label="The full setup">
+      <video muted loop playsinline preload="auto" src="media/booth.mp4" poster="media/booth.jpg" aria-label="3D animation of a DJ booth with two speaker stacks and moving lights"></video>
+      <p class="ghost" aria-hidden="true">SETUP</p>
+      <div class="copy"><p class="kicker">DJ · Sound · Light</p><h1>Your party,<br>fully wired</h1><a class="pill" href="#contact" data-need="DJ + equipment">Book the full setup <span>→</span></a></div>
+    </article>
+    <article class="slide" data-label="Hire a DJ">
+      <video muted loop playsinline preload="metadata" src="media/dj.mp4" poster="media/dj.jpg" aria-label="3D animation of a DJ in headphones working the decks in a haze of beams"></video>
+      <p class="ghost" aria-hidden="true">DJ</p>
+      <div class="copy"><p class="kicker">20+ years behind the decks</p><h2>Hire a DJ<br>who reads the room</h2><a class="pill" href="#contact" data-need="A DJ">Book a DJ <span>→</span></a></div>
+    </article>
+    <article class="slide" data-label="Rent the decks">
+      <video muted loop playsinline preload="metadata" src="media/deck.mp4" poster="media/deck.jpg" aria-label="3D animation circling two CDJ players and a mixer inside a ring of light"></video>
+      <p class="ghost" aria-hidden="true">DECKS</p>
+      <div class="copy"><p class="kicker">CDJ-3000 · DJM-A9</p><h2>Club decks<br>at your place</h2><a class="pill" href="#contact" data-need="Equipment rental">Rent the decks <span>→</span></a></div>
+    </article>
+    <article class="slide" data-label="Rent the sound">
+      <video muted loop playsinline preload="metadata" src="media/speaker.mp4" poster="media/speaker.jpg" aria-label="3D animation of Pioneer DJ speakers lifting their grilles to show the drivers"></video>
+      <p class="ghost" aria-hidden="true">SOUND</p>
+      <div class="copy"><p class="kicker">Pioneer DJ XPRS2</p><h2>Sound that<br>fills the night</h2><a class="pill" href="#contact" data-need="Equipment rental">Rent the sound <span>→</span></a></div>
+    </article>
+  </div>
+  <div class="arrows"><button type="button" id="next" aria-label="Next">→</button><button type="button" id="prev" aria-label="Previous">←</button><p class="count"><b id="num">01</b> / 04</p></div>
+    <ol class="timeline" id="timeline"></ol>
+</section>
+
+<section class="panels" id="services">
+  <article>
+    <h2>About <i>+</i></h2>
+    <p>We bring the music, the sound system and the lights, set everything up professionally, and make sure your night sounds and looks exactly the way it should, from the first guest to the last song.</p>
+    <img src="media/decks.jpg" alt="" loading="lazy">
+  </article>
+  <article>
+    <h2>Services <i>+</i></h2>
+    <ul class="list">
+      <li><a href="#contact" data-need="A DJ"><b>Hire a DJ</b><span>They play what your guests want, with their own sound, lights and a wireless mic.</span></a></li>
+      <li><a href="#contact" data-need="Equipment rental"><b>Rent equipment</b><span>For a night or long term. We deliver, install, test and collect.</span></a></li>
+      <li><a href="#contact" data-need="DJ classes"><b>Learn to DJ</b><span>From your first mix to playing a set live, on club gear.</span></a></li>
+      <li><a href="#contact" data-need="Fixed installation"><b>Installations</b><span>Permanent sound and light for restaurants, bars, beach clubs and villas.</span></a></li>
+    </ul>
+  </article>
+  <article id="occasions">
+    <h2>Occasions <i>+</i></h2>
+    <ul class="words"><li>Private parties</li><li>Weddings</li><li>Restaurants and bars</li><li>Birthdays</li><li>Corporate</li><li>Boat parties</li><li>Festivals</li></ul>
+    <img src="media/pool.jpg" alt="Friends at a pool party under string lights at sunset" loading="lazy">
+  </article>
+</section>
+
+<section class="gear" id="gear">
+  <header><h2>The equipment <i>+</i></h2><a href="#contact" data-need="Equipment rental">Ask for a quote →</a></header>
+  <ul>
+    <li><figure><img src="media/p_cdj.jpg?v=2" alt="3D render of a Pioneer CDJ-3000 player" loading="lazy"><video data-src="media/p_cdj.mp4" muted loop playsinline aria-hidden="true"></video></figure><h3>CDJ-3000 players</h3><p>The deck you find in clubs.</p></li>
+    <li><figure><img src="media/p_mixer.jpg?v=2" alt="3D render of a Pioneer DJM-A9 mixer" loading="lazy"><video data-src="media/p_mixer.mp4" muted loop playsinline aria-hidden="true"></video></figure><h3>DJM-A9 mixer</h3><p>Four channels and two mics.</p></li>
+    <li><figure><img src="media/p_speaker.jpg?v=3" alt="3D render of a Pioneer DJ XPRS122 speaker" loading="lazy"><video data-src="media/p_speaker.mp4?v=3" muted loop playsinline aria-hidden="true"></video></figure><h3>XPRS122 speakers</h3><p>Sized to your guest count.</p></li>
+    <li><figure><img src="media/p_sub.jpg?v=3" alt="3D render of a Pioneer DJ XPRS1152S subwoofer" loading="lazy"><video data-src="media/p_sub.mp4?v=3" muted loop playsinline aria-hidden="true"></video></figure><h3>XPRS1152S subs</h3><p>The low end for the dance floor.</p></li>
+    <li><figure><img src="media/p_light.jpg?v=2" alt="3D render of a moving head light" loading="lazy"><video data-src="media/p_light.mp4" muted loop playsinline aria-hidden="true"></video></figure><h3>Moving heads</h3><p>Beams, uplighting and festoons.</p></li>
+  </ul>
+</section>
+
+<section class="process" id="process">
+  <ol>
+    <li><h3>Tell us about it</h3><p>Date, place, number of guests, and what you need.</p></li>
+    <li><h3>Get a clear quote</h3><p>We reply fast. No hidden extras for travel or setup.</p></li>
+    <li><h3>We set it all up</h3><p>We arrive early, install and test everything.</p></li>
+    <li><h3>You enjoy it</h3><p>Your guests dance, and we pack up when it's over.</p></li>
+  </ol>
+</section>
+
+<section class="contact" id="contact">
+  <div class="side">
+    <img class="stamp" src="icon.svg" alt="" width="56" height="50">
+    <h2>Let's make<br>it loud</h2>
+    <details><summary>How far in advance should I book?</summary><p>For weddings and summer weekends, the earlier the better. For smaller parties and rental, a week or two is usually fine.</p></details>
+    <details><summary>Can I rent equipment without a DJ?</summary><p>Yes. We deliver, install and test it, show you how it works, and collect it afterwards.</p></details>
+    <details><summary>Can I choose the music?</summary><p>Of course. Send your must-play and never-play lists, and the DJ builds the set around them.</p></details>
+    <details><summary>Do you do outdoor events?</summary><p>Yes: gardens, terraces, pools, beaches and villas.</p></details>
+    <p class="ways"><a href="mailto:hello@ariasound.es">hello@ariasound.es</a><a href="tel:+34672968706">+34 672 968 706</a><a href="https://wa.me/34672968706" target="_blank" rel="noopener">WhatsApp</a><a href="https://instagram.com/zias_vc" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+  <form id="enquiry" novalidate>
+    <label class="full">What do you need?<select name="Need" id="fNeed"><option>A DJ</option><option>Equipment rental</option><option>DJ + equipment</option><option>Fixed installation</option><option>DJ classes</option></select></label>
+    <label>Name<input name="Name" id="fName" required autocomplete="name"></label>
+    <label>Email<input name="Email" id="fEmail" type="email" required autocomplete="email"></label>
+    <label>Phone or WhatsApp<input name="Phone" type="tel" autocomplete="tel"></label>
+    <label>Event date<input name="Date" id="fDate" type="date"></label>
+    <label>Guests<input name="Guests" type="number" min="1"></label>
+    <label>Type of event<select name="Event"><option>Private party</option><option>Wedding</option><option>Restaurant / bar</option><option>Birthday</option><option>Corporate</option><option>Other</option></select></label>
+    <label class="full">Tell us more<textarea name="Message" rows="4"></textarea></label>
+    <div class="full"><button class="pill" type="submit">Send enquiry <span>→</span></button><p id="fMsg" role="status"></p></div>
+  </form>
+</section>
+</main>
+
+<footer>
+  <div class="mark"><img src="icon.svg" alt="" width="72" height="65"><img src="logo.svg" alt="ARIA" width="190" height="70"></div>
+  <div class="brands"><img src="brands/pioneer.png" alt="Pioneer"><img src="brands/technics.png" alt="Technics"><img src="brands/jbl.png" alt="JBL"><img src="brands/shure.png" alt="Shure"><img src="brands/sennheiser.png" alt="Sennheiser"><img src="brands/qsc.png" alt="QSC"><img src="brands/alto.png" alt="Alto"><img src="brands/eurolite.png" alt="Eurolite"><img src="brands/prolyte.png" alt="Prolyte"></div>
+  <div class="foot">
+    <p class="barcode" aria-hidden="true"></p>
+    <p>3D models: <a href="https://sketchfab.com/3d-models/de807aa8a5e146bb866b95b58d0c531b" target="_blank" rel="noopener">CDJ-3000 and DJM-A9 by MaxTht</a>, <a href="https://sketchfab.com/3d-models/ce283a1277bb4e98bd29b157075e003f" target="_blank" rel="noopener">moving head by Lord Henry</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Photos from Unsplash.</p>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="app.js?v=2"></script>
+<!-- published automatically -->
+</body>
+</html>
