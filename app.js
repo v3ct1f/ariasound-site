@@ -98,6 +98,6 @@ $('#enquiry').addEventListener('submit', (e) => {
   if (!ok) { $('#fMsg').textContent = 'Please add your name and a valid email.'; return; }
   const d = new FormData(e.target);
   const body = [...d.entries()].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n');
-  location.href = `mailto:hello@ariasound.es?subject=${encodeURIComponent(`Enquiry: ${d.get('Need')}`)}&body=${encodeURIComponent(body)}`;
+  location.href = `mailto:info@ariasound.es?subject=${encodeURIComponent(`Enquiry: ${d.get('Need')}`)}&body=${encodeURIComponent(body)}`;
   $('#fMsg').textContent = 'Opening your email app. Thank you!';
 });
