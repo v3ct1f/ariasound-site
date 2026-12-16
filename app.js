@@ -49,8 +49,8 @@ hero.addEventListener('pointerdown', (e) => { startX = e.clientX; });
 hero.addEventListener('pointerup', (e) => { if (Math.abs(e.clientX - startX) > 60) show(at + (e.clientX < startX ? 1 : -1)); });
 show(0);
 
-/* ---------- equipment: a card plays its product animation on hover, or while in view on touch screens ---------- */
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+/* ---------- equipment: every card plays its product animation by itself while it is on screen ---------- */
+{
   const set = (li, on) => {
     const v = li.querySelector('video');
     li.dataset.on = on ? '1' : '';
@@ -63,16 +63,8 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       li.rest = setTimeout(() => { v.pause(); if (v.src) v.currentTime = 0; }, 260);   // after the fade out
     }
   };
-  const cards = $$('.gear li');
-  if (matchMedia('(hover: hover)').matches) {
-    cards.forEach((li) => {
-      li.addEventListener('pointerenter', () => set(li, true));
-      li.addEventListener('pointerleave', () => set(li, false));
-    });
-  } else {
-    const seen = new IntersectionObserver((es) => es.forEach((e) => set(e.target, e.isIntersecting)), { threshold: 0.75 });
-    cards.forEach((li) => seen.observe(li));
-  }
+  const seen = new IntersectionObserver((es) => es.forEach((e) => set(e.target, e.isIntersecting)), { threshold: 0.35 });
+  $$('.gear li').forEach((li) => seen.observe(li));
 }
 
 /* ---------- nav ---------- */
