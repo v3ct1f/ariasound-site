@@ -49,7 +49,7 @@ hero.addEventListener('pointerdown', (e) => { startX = e.clientX; });
 hero.addEventListener('pointerup', (e) => { if (Math.abs(e.clientX - startX) > 60) show(at + (e.clientX < startX ? 1 : -1)); });
 show(0);
 
-/* ---------- equipment: every card plays its product animation by itself while it is on screen ---------- */
+/* ---------- equipment: a card plays its product animation on hover, or while in view on touch screens ---------- */
 {
   const set = (li, on) => {
     const v = li.querySelector('video');
@@ -63,8 +63,16 @@ show(0);
       li.rest = setTimeout(() => { v.pause(); if (v.src) v.currentTime = 0; }, 260);   // after the fade out
     }
   };
-  const seen = new IntersectionObserver((es) => es.forEach((e) => set(e.target, e.isIntersecting)), { threshold: 0.35 });
-  $$('.gear li').forEach((li) => seen.observe(li));
+  const cards = $$('.gear li');
+  if (matchMedia('(hover: hover)').matches) {
+    cards.forEach((li) => {
+      li.addEventListener('pointerenter', () => set(li, true));
+      li.addEventListener('pointerleave', () => set(li, false));
+    });
+  } else {
+    const seen = new IntersectionObserver((es) => es.forEach((e) => set(e.target, e.isIntersecting)), { threshold: 0.75 });
+    cards.forEach((li) => seen.observe(li));
+  }
 }
 
 /* ---------- nav ---------- */
